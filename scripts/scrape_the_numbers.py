@@ -1266,8 +1266,14 @@ def main():
         else:
             daily_dates.append(start_d)
     else:
-        # Default: yesterday only
-        daily_dates.append(now - timedelta(days=1))
+        # Default: yesterday plus the six days before it. The Numbers often
+        # posts a day's chart incompletely at first (e.g. only 12 films on
+        # Thanksgiving Wednesday) or revises round-number studio estimates to
+        # actuals a few days later. Re-scraping the trailing week every run
+        # heals those days automatically. Hand fixes live in
+        # daily_overrides.json, which is re-applied on every scrape.
+        for _back in range(7, 0, -1):
+            daily_dates.append(now - timedelta(days=_back))
 
     # ── Daily chart ────────────────────────────────────────────────
     if args.mode in ("daily", "all"):
