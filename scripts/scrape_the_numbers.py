@@ -523,7 +523,11 @@ def apply_title_canonicalization(archive_chart: list[dict]) -> list[dict]:
             # Leave" shares only {you, can} with "You Can See Everything" and was
             # silently rewritten to it (Tue 10/20). Without a strong unique token,
             # require the shared words to cover >= 75% of one title.
-            ok = cov >= 0.5 and (has_strong or (len(shared) >= 2 and cov >= 0.75))
+            # Full containment: every word of the scheduled title appears in the
+            # scraped one, which has at most one extra word ("Disney's Hexed" ->
+            # "Hexed"). Safe because the whole release title is matched.
+            contained = (cov_release >= 0.999 and len(scraped_toks) <= len(rel_toks) + 1)
+            ok = cov >= 0.5 and (has_strong or contained or (len(shared) >= 2 and cov >= 0.75))
             score = len(shared) + (1.0 if has_strong else 0.0) + cov
             if ok and score > best_score:
                 best = canon
@@ -699,7 +703,11 @@ def apply_preview_filter(day_iso: str, archive_chart: list[dict]) -> list[dict]:
             cov_release = len(shared) / max(1, len(rel_toks))
             cov = max(cov_scraped, cov_release)
             score = len(shared) + (1.0 if has_strong else 0.0) + cov
-            ok = cov >= 0.5 and (has_strong or (len(shared) >= 2 and cov >= 0.75))
+            # Full containment: every word of the scheduled title appears in the
+            # scraped one, which has at most one extra word ("Disney's Hexed" ->
+            # "Hexed"). Safe because the whole release title is matched.
+            contained = (cov_release >= 0.999 and len(scraped_toks) <= len(rel_toks) + 1)
+            ok = cov >= 0.5 and (has_strong or contained or (len(shared) >= 2 and cov >= 0.75))
             if ok and score > best_score:
                 best = rd
                 best_score = score
