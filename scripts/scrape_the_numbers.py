@@ -1473,6 +1473,18 @@ def main():
             if not weekend_raw:
                 print("  No weekend data scraped — skipping save.")
             else:
+                # Same title cleanup the daily scrape gets. Without it the
+                # weekend chart kept The Numbers' marketing title ("Disney's
+                # Hexed"), which no archived weekend knew, so enrich_weekend
+                # flagged the film is_new again on its second weekend.
+                weekend_raw = apply_title_canonicalization(weekend_raw)
+                # Canonicalization blanks movie_url; restore it from the
+                # archive so the row links to (and matches) the same film.
+                _, _url_for_title = _archive_first_seen()
+                for _row in weekend_raw:
+                    if not (_row.get("movie_url") or "").strip():
+                        _row["movie_url"] = _url_for_title.get(
+                            _norm_title_key(_row.get("title")), "")
                 weekend_enriched = enrich_weekend(
                     weekend_raw, prev_path, yearly if yearly else [],
                     current_friday_str=friday_str,
