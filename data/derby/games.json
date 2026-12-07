@@ -1,13 +1,39 @@
 {
-  "updated": "2026-12-01",
-  "current_weekend": "2026-12-04",
+  "updated": "2026-12-07",
+  "current_weekend": "2026-12-11",
   "games": [
+    {
+      "weekend": "2026-12-11",
+      "date_to": "2026-12-13",
+      "label": "December 11–13",
+      "label_long": "December 11–13, 2026",
+      "status": "open",
+      "submit_deadline": "2026-12-10T23:59:59-05:00",
+      "headliner": "Pre-Dunesday Weekend",
+      "allowed_titles": [
+        "Behemoth!",
+        "Club Kid",
+        "Ebenezer",
+        "Focker-In-Law",
+        "Hershey",
+        "Hexed",
+        "I Play Rocky",
+        "Spider-Man: Brand New Day",
+        "The Cat in the Hat",
+        "The Further Mis-Adventures of Cliff Booth",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Violent Night 2",
+        "Zero A.D.: The Birth of Christ"
+      ],
+      "averages_url": null,
+      "leaderboard_url": null
+    },
     {
       "weekend": "2026-12-04",
       "date_to": "2026-12-06",
       "label": "December 4–6",
       "label_long": "December 4–6, 2026",
-      "status": "open",
+      "status": "closed",
       "submit_deadline": "2026-12-03T23:59:59-05:00",
       "headliner": "Post-Thanksgiving Weekend",
       "allowed_titles": [
