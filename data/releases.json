@@ -1660,12 +1660,20 @@
           "date": "2026-12-11",
           "releases": [
             {
-              "title": "The Debut",
-              "genre": "Comedy / Drama / Musical",
-              "distributor": "A24",
+              "title": "Zero A.D.: The Birth of Christ",
+              "genre": "Drama / Thriller",
+              "distributor": "Angel Studios",
+              "release": "Wide",
+              "is_wide": true,
+              "theaters": 3346
+            },
+            {
+              "title": "George Michael: The Faith Tour",
+              "genre": "Concert",
+              "distributor": "Bleecker Street",
               "release": "Limited",
               "is_wide": false,
-              "theaters": null
+              "theaters": 1347
             },
             {
               "title": "Ink",
@@ -1673,15 +1681,15 @@
               "distributor": "Netflix",
               "release": "Limited",
               "is_wide": false,
-              "theaters": null
+              "theaters": 269
             },
             {
-              "title": "Zero A.D.: The Birth of Christ",
-              "genre": "Drama / Thriller",
-              "distributor": "Angel Studios",
-              "release": "Wide",
-              "is_wide": true,
-              "theaters": null
+              "title": "The Debut",
+              "genre": "Comedy / Drama / Musical",
+              "distributor": "A24",
+              "release": "Limited",
+              "is_wide": false,
+              "theaters": 5
             }
           ]
         },
