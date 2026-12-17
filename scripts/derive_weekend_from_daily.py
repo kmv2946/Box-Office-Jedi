@@ -99,6 +99,17 @@ def derive(friday: date) -> bool:
                 gross = sun_r["total_gross"] - I_thu[k]["total_gross"]
             elif k not in prev_by and ((sun_r.get("days_in_release") or 99) <= 3 or (old and old.get("is_new"))):
                 gross = sun_r["total_gross"]
+        # Sanity check: a re-release of an old film has no Thursday row and no
+        # prior weekend in OUR archive, so it looked "brand new" and its
+        # cumulative total (which includes every earlier run, e.g. The Holiday's
+        # 2006 gross) was booked as one weekend's gross ($63.8M vs the real
+        # $0.49M). If the three daily grosses are all present and the cumulative
+        # figure is more than double their sum, trust the daily sum instead.
+        if gross is not None and k in I_fri and k in I_sat and k in I_sun:
+            _fss = (I_fri[k].get("daily_gross") or 0) + (I_sat[k].get("daily_gross") or 0) + (I_sun[k].get("daily_gross") or 0)
+            if _fss > 0 and gross > 2 * _fss:
+                print(f"  {friday}: {sun_r.get('title') if sun_r else k}: cumulative-based gross {gross:,} is >2x the Fri-Sun daily sum {_fss:,} (re-release?) — using the daily sum.")
+                gross = _fss
         if gross is None and k in I_fri and k in I_sat and k in I_sun:
             gross = (I_fri[k].get("daily_gross") or 0) + (I_sat[k].get("daily_gross") or 0) + (I_sun[k].get("daily_gross") or 0)
         if gross is None:
