@@ -1,6 +1,112 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-18",
   "weekends": [
+    {
+      "date_from": "2026-12-18",
+      "date_to": "2026-12-20",
+      "predictions": [
+        {
+          "pred_rank": 1,
+          "title": "Avengers: Doomsday",
+          "is_new": true,
+          "theaters": 4020,
+          "predicted_m": 382.5,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 1
+        },
+        {
+          "pred_rank": 2,
+          "title": "Dune: Part Three",
+          "is_new": true,
+          "theaters": 3602,
+          "predicted_m": 90.3,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 1
+        },
+        {
+          "pred_rank": 3,
+          "title": "Zero A.D.: The Birth of Christ",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 5.8,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 2
+        },
+        {
+          "pred_rank": 4,
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 4.4,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 5
+        },
+        {
+          "pred_rank": 5,
+          "title": "Focker-In-Law",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 2.3,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 4
+        },
+        {
+          "pred_rank": 6,
+          "title": "Hexed",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 1.9,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 4
+        },
+        {
+          "pred_rank": 7,
+          "title": "Ebenezer",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 1.6,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 6
+        },
+        {
+          "pred_rank": 8,
+          "title": "Violent Night 2",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 1.1,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 3
+        },
+        {
+          "pred_rank": 9,
+          "title": "I Play Rocky",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 0.9,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 7
+        },
+        {
+          "pred_rank": 10,
+          "title": "The Cat in the Hat",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 0.4,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 7
+        }
+      ]
+    },
     {
       "date_from": "2026-12-11",
       "date_to": "2026-12-13",
