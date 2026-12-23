@@ -1,13 +1,40 @@
 {
-  "updated": "2026-12-14",
-  "current_weekend": "2026-12-18",
+  "updated": "2026-12-23",
+  "current_weekend": "2026-12-25",
   "games": [
+    {
+      "weekend": "2026-12-25",
+      "date_to": "2026-12-27",
+      "label": "December 25–27",
+      "label_long": "December 25–27, 2026",
+      "status": "open",
+      "submit_deadline": "2026-12-24T23:59:59-05:00",
+      "headliner": "Christmas Weekend",
+      "allowed_titles": [
+        "Avengers: Doomsday",
+        "Club Kid",
+        "Dune: Part Three",
+        "Ebenezer",
+        "Focker-In-Law",
+        "Hexed",
+        "I Play Rocky",
+        "Jumanji: Open World",
+        "Mr. Irrelevant",
+        "The Angry Birds Movie 3",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Violent Night 2",
+        "Werwulf",
+        "Zero A.D.: The Birth of Christ"
+      ],
+      "averages_url": null,
+      "leaderboard_url": null
+    },
     {
       "weekend": "2026-12-18",
       "date_to": "2026-12-20",
       "label": "December 18–20",
       "label_long": "December 18–20, 2026",
-      "status": "open",
+      "status": "closed",
       "submit_deadline": "2026-12-17T23:59:59-05:00",
       "headliner": "Dunesday Weekend",
       "allowed_titles": [
