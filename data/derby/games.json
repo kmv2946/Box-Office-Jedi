@@ -1,13 +1,39 @@
 {
-  "updated": "2026-12-23",
-  "current_weekend": "2026-12-25",
+  "updated": "2026-12-30",
+  "current_weekend": "2027-01-01",
   "games": [
+    {
+      "weekend": "2027-01-01",
+      "date_to": "2027-01-03",
+      "label": "January 1–3",
+      "label_long": "January 1–3, 2027",
+      "status": "open",
+      "submit_deadline": "2026-12-31T23:59:59-05:00",
+      "headliner": "New Year’s Weekend",
+      "allowed_titles": [
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "Ebenezer",
+        "Focker-In-Law",
+        "Hexed",
+        "Jumanji: Open World",
+        "Mr. Irrelevant",
+        "Pendulum",
+        "The Angry Birds Movie 3",
+        "The Debut",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Werwulf",
+        "Zero A.D.: The Birth of Christ"
+      ],
+      "averages_url": null,
+      "leaderboard_url": null
+    },
     {
       "weekend": "2026-12-25",
       "date_to": "2026-12-27",
       "label": "December 25–27",
       "label_long": "December 25–27, 2026",
-      "status": "open",
+      "status": "closed",
       "submit_deadline": "2026-12-24T23:59:59-05:00",
       "headliner": "Christmas Weekend",
       "allowed_titles": [
@@ -28,7 +54,7 @@
         "Zero A.D.: The Birth of Christ"
       ],
       "averages_url": null,
-      "leaderboard_url": null
+      "leaderboard_url": "data/derby/leaderboard-2026-12-25.json"
     },
     {
       "weekend": "2026-12-18",
@@ -55,7 +81,7 @@
         "Zero A.D.: The Birth of Christ"
       ],
       "averages_url": null,
-      "leaderboard_url": null
+      "leaderboard_url": "data/derby/leaderboard-2026-12-18.json"
     },
     {
       "weekend": "2026-12-11",
