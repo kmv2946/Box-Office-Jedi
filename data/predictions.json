@@ -1,6 +1,112 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2027-01-02",
   "weekends": [
+    {
+      "date_from": "2027-01-01",
+      "date_to": "2027-01-03",
+      "predictions": [
+        {
+          "pred_rank": 1,
+          "title": "Avengers: Doomsday",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 48.6,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 3
+        },
+        {
+          "pred_rank": 2,
+          "title": "Jumanji: Open World",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 31.7,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 2
+        },
+        {
+          "pred_rank": 3,
+          "title": "Dune: Part Three",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 25.8,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 3
+        },
+        {
+          "pred_rank": 4,
+          "title": "Werwulf",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 10.1,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 2
+        },
+        {
+          "pred_rank": 5,
+          "title": "The Debut",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 5.9,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 4
+        },
+        {
+          "pred_rank": 6,
+          "title": "The Angry Birds Movie 3",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 5.8,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 2
+        },
+        {
+          "pred_rank": 7,
+          "title": "Mr. Irrelevant",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 5.1,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 2
+        },
+        {
+          "pred_rank": 8,
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 3.8,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 7
+        },
+        {
+          "pred_rank": 9,
+          "title": "Focker-In-Law",
+          "is_new": false,
+          "theaters": null,
+          "predicted_m": 1.5,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 6
+        },
+        {
+          "pred_rank": 10,
+          "title": "Pendulum",
+          "is_new": true,
+          "theaters": 1187,
+          "predicted_m": 1.4,
+          "actual_m": null,
+          "actual_total_m": null,
+          "weeks": 1
+        }
+      ]
+    },
     {
       "date_from": "2026-12-25",
       "date_to": "2026-12-27",
